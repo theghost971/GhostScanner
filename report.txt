@@ -1,0 +1,22 @@
+===== Ghost Scanner Report =====
+
+[SYSTEM]
+OS: Android
+Release: 11
+Machine: aarch64
+
+[NETWORK]
+Local IP: 127.0.0.1
+External IP: 149.22.91.1
+
+[STORAGE]
+Total: 22.59 GB
+Used: 12.07 GB
+Free: 10.51 GB
+
+[PORTS]
+Open Ports: 0
+List: []
+
+[SECURITY]
+Risk Level: MEDIUM
